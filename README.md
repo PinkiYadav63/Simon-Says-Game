@@ -3,6 +3,10 @@
 
 A fun memory-based game built using HTML, CSS, and JavaScript.
 
+## Game Preview
+
+![Simon Says Game](simon-says-game.png)
+
 ## Features
 - Interactive four-color buttons
 - Random color sequence generation
