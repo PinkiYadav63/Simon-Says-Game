@@ -3,6 +3,17 @@
 
 A fun memory-based game built using HTML, CSS, and JavaScript.
 
+
+## 🚀 Live Demo
+
+Play the game here: 
+[Simon Says Game - Live](https://pinkiyadav63.github.io/Simon-Says-Game/)
+
+## 💻 GitHub Repository
+
+[View Source Code](https://github.com/PinkiYadav63/Simon-Says-Game)
+
+
 ## Game Preview
 
 ![Simon Says Game](simon-says-game.png)
